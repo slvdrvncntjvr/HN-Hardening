@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd \"c:\\\\Users\\\\Vincent\\\\VS Codes\\\\Host and Network Hardening\"; python -m http\\.server 8765$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
